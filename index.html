@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A3 — Terminal de carga solta</title>
+<meta name="description" content="Modelo 3D conceitual de um terminal de carga solta: recebimento, armazenagem e embarque. Autoria A3 — Infraestrutura de Conexão Econômica.">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+  :root { --tinta:#12212b; --papel:#f7f6f2; --linha:#d8d5cc; --acento:#1d6f5a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         line-height:1.55; }
+  header { padding:28px 22px 18px; border-bottom:1px solid var(--linha); }
+  .kicker { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--acento); font-weight:600; }
+  h1 { margin:6px 0 4px; font-size:26px; line-height:1.2; }
+  .sub { margin:0; color:#4a5a63; font-size:15px; }
+  main { max-width:1100px; margin:0 auto; padding:0 22px 60px; }
+  model-viewer { width:100%; height:min(62vh, 560px); background:#eceae4; border:1px solid var(--linha);
+                 border-radius:10px; margin:22px 0 6px; }
+  .aviso { background:#fff; border:1px solid var(--linha); border-left:4px solid var(--acento);
+           padding:12px 14px; border-radius:6px; font-size:14px; margin:16px 0; }
+  h2 { font-size:16px; margin:26px 0 8px; }
+  ul { margin:8px 0 0 18px; padding:0; }
+  li { margin:3px 0; font-size:15px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; margin-top:8px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--linha); vertical-align:top; }
+  th { font-weight:600; color:#33454f; }
+  code { background:#efece4; padding:1px 5px; border-radius:4px; font-size:13px; }
+  footer { margin-top:34px; padding-top:14px; border-top:1px solid var(--linha); font-size:13px; color:#5a6a73; }
+  a { color:var(--acento); }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">A3 — Infraestrutura de Conexão Econômica</div>
+  <h1>A3 — Terminal de carga solta</h1>
+  <p class="sub">Modelo 3D conceitual de um terminal de carga solta e granel sólido: recebimento, armazenagem, embarque e apoio operacional.</p>
+</header>
+
+<main>
+  <model-viewer src="A3-terminal-carga-solta.gltf" alt="Modelo 3D de um terminal de carga solta com galpão, doca de embarque e pátio"
+                camera-controls auto-rotate touch-action="pan-y" shadow-intensity="0.6"
+                exposure="0.9" camera-orbit="35deg 62deg 320m" field-of-view="32deg"
+                ar-status="not-presenting">
+    <div slot="progress-bar"></div>
+  </model-viewer>
+
+  <div class="aviso">
+    <strong>Modelo conceitual.</strong> Peça genérica, criada para estudo de fluxo. Não reproduz instalações, layout, dimensões
+    ou operação de nenhum terminal existente, e não tem vínculo com empresas do setor.
+  </div>
+
+  <h2>O que o modelo mostra</h2>
+  <ul>
+    <li>Portaria e balança rodoviária na entrada</li>
+    <li>Área de recebimento com pilhas de carga</li>
+    <li>Galpão de armazenagem com pilares, cobertura e racks internos</li>
+    <li>Doca de embarque com cinco portões, marquise e pátio de carretas</li>
+    <li>Apoio operacional (escritório e oficina)</li>
+    <li>Pátio de manobra com eixo de circulação sinalizado</li>
+  </ul>
+
+  <h2>Ficha técnica</h2>
+  <table>
+    <tr><th>Escala</th><td>1 unidade = 1 metro (área total de 210 m por 130 m)</td></tr>
+    <tr><th>Eixos</th><td>Y para cima</td></tr>
+    <tr><th>Formato</th><td>glTF 2.0 (<code>.gltf</code>, buffer embutido), com versões em COLLADA (<code>.dae</code>) e Wavefront (<code>.obj</code> + <code>.mtl</code>)</td></tr>
+    <tr><th>Autoria</th><td>A3 — Infraestrutura de Conexão Econômica</td></tr>
+    <tr><th>Data</th><td>22/12/2026</td></tr>
+    <tr><th>Licença</th><td>CC BY 4.0, com atribuição à A3</td></tr>
+  </table>
+
+  <h2>Arquivos</h2>
+  <ul>
+    <li><a href="A3-terminal-carga-solta.gltf" download>glTF 2.0</a> (abre no Blender, no SketchUp, no Windows 3D Viewer e em visualizadores web)</li>
+    <li><a href="A3-terminal-carga-solta.dae" download>COLLADA</a></li>
+    <li><a href="A3-terminal-carga-solta.obj" download>Wavefront OBJ</a></li>
+  </ul>
+
+  <footer>
+    Publicado pela A3 — Infraestrutura de Conexão Econômica. Modelo produzido a partir de geometria própria, sem uso de arquivos de terceiros.
+  </footer>
+</main>
+</body>
+</html>
