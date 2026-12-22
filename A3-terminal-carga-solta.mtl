@@ -1,0 +1,28 @@
+newmtl asfalto
+Kd 0.320 0.330 0.350
+Ka 0.1 0.1 0.1
+
+newmtl concreto
+Kd 0.720 0.710 0.680
+Ka 0.1 0.1 0.1
+
+newmtl aco
+Kd 0.550 0.600 0.660
+Ka 0.1 0.1 0.1
+
+newmtl cobertura
+Kd 0.300 0.450 0.600
+Ka 0.1 0.1 0.1
+
+newmtl carga
+Kd 0.720 0.450 0.200
+Ka 0.1 0.1 0.1
+
+newmtl verde
+Kd 0.300 0.500 0.320
+Ka 0.1 0.1 0.1
+
+newmtl sinaliza
+Kd 0.900 0.750 0.200
+Ka 0.1 0.1 0.1
+
